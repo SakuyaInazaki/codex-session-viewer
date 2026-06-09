@@ -11,17 +11,9 @@ Recorder, a per-turn X-Ray, and a heuristic User Emotion layer.
 Single Python file for the server, single HTML file for the UI. **No `pip install`,
 no build step, no frameworks** — and it runs anywhere Codex does.
 
-```
-  ┌─────────────────────────────────────────┐
-  │  ●REC   C V R · FLIGHT  RECORDER         │
-  │  ┌───────────────────────────────────┐  │
-  │  │  ▁▃▅▂▆▇▃▁▄▆▂▅▇▃▁▂▅▆▃▁▄▇▅▂▃▆▁▄▂▅▇  │  │
-  │  └───────────────────────────────────┘  │
-  │  PROMPT · THINKING · REPLY · FRICTION    │
-  └─────────────────────────────────────────┘
-```
+![Codex Session Viewer — darkroom flight-recorder UI](docs/screenshot.jpg)
 
-*(Run `python3 viewer.py` and load a session to see it live. Screenshots/GIF welcome via PR.)*
+*Standby screen. Run `python3 viewer.py`, paste a session ID, and the recorder spins up.*
 
 ## Who is this for?
 
